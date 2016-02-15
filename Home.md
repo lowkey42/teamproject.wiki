@@ -3,6 +3,7 @@ Links:
 * Test Assets: https://www.patreon.com/posts/4322781
 * Texture Packer: http://www.leshylabs.com/apps/sstool/
 * Shader: https://www.shadertoy.com/view/MlB3DV
+* Schatten: https://github.com/mattdesl/lwjgl-basics/wiki/2D-Pixel-Perfect-Shadows
 
 
 Ideen für Namen:
