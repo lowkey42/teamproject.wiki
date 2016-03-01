@@ -5,9 +5,15 @@ Links:
 * Shader: https://www.shadertoy.com/view/MlB3DV
 * Schatten: https://github.com/mattdesl/lwjgl-basics/wiki/2D-Pixel-Perfect-Shadows
 
+Grafik-Style:
+* Buch/Fantasy
+    * http://www.modvive.com/wp-content/uploads/2015/08/Trine-3-2D-level.jpg
+    * http://wiiudaily.com/wp-content/uploads/2012/05/rayman-legends-wii-u-12.jpg?835c8a
+* Labor/Portal
+    * http://portal.wecreatestuff.com/p5.jpg
+    * http://i46.tinypic.com/2555bic.png
 
 Ideen für Namen:
-* Dying Light (bereits belegt)
 * Last Light
 * Soul Light
 * A light Novel
