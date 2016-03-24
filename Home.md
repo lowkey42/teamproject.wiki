@@ -20,3 +20,5 @@ Ideen für Namen:
 * Dying Light
 * Fiat Lux
 * Lux
+
+GDD: https://docs.google.com/document/d/1Khx-zaGejP4JmmYAphxrLZqYSuMd7NxxiCfm1i35h40/edit?usp=sharing
