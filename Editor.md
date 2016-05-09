@@ -25,6 +25,7 @@ Bis die UI implementiert ist, erfolgt die Bedienung des Editor gezwungener maße
 # Workarounds
 * Aktuell wird immer das selbe Level geladen/gespeichert, dass sich unter Windows im Benutzerverzeichnis unter %USERPROFILE%\Documents\My Games\IntoTheLight\levels\level_test.map
 * Ändern der Auflösung und weiterer Einstellungen in %USERPROFILE%\Documents\My Games\IntoTheLight\graphics-cfg.json
+* Da beim Starten des Levels eine lokale Kopie unter oben genanntem Pfad gespeichert wird, muss diese ggf gelöscht werden, damit Änderungen am Level aus assets_ext lokal sichtbar werden.
 * Verwalten/Editieren mehrerer Level: Umbenennen der Level-Dateien abhängig davon welche bearbeitet werden soll
 * Ändern des Hintergrunds oder der Lichtstimmung: Öffnen der Level-Datei in einem Text-Editor und anpassen der Werte für "environment_id" (asset-name des Hintergrunds), "environment_light_color", "environment_light_direction", "ambient_brightness"
 * Erstellen einer neuen Art von Entity (Blueprint): 
