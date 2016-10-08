@@ -20,5 +20,9 @@ Ideen für Namen:
 * Dying Light
 * Fiat Lux
 * Lux
+* Blazing Bleakness
+* Banishing Bleakness | Banished Bleakness
+* Blaze
+* Banished Blaze
 
 GDD: https://docs.google.com/document/d/1Khx-zaGejP4JmmYAphxrLZqYSuMd7NxxiCfm1i35h40/edit?usp=sharing
